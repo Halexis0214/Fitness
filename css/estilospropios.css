@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.italianno-regular {
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+h1{
+color:purple;
+font-size: 50px;
+}
+
+#logo
+{
+    width: 200px;
+    height: 200px;
+
+}
+.fotografia
+{
+   /* border:3px solid blue; */
+}
+nav > a
+{
+    text-decoration-line: none;
+}
+
+#fondoCabeza
+{
+    width: 100%; 
+    height: 400px;
+    border: 2px solid black;
+    background-color: #581777;
+}
+#cajaLogo
+{
+    padding-top: 100px;
+}
+#textoLogo
+{
+    color: #DED7F2;
+    font-size: 50px;
+}
